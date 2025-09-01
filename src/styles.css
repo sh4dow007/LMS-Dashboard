@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+  --soft: #f7f8fc;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-card;
+}
+
+.soft-panel {
+  background: radial-gradient(120% 120% at 0% 0%, #f7f8ff 0%, #f5f7fb 40%, #ffffff 100%);
+}
+
+.scrollbar-thin::-webkit-scrollbar{
+  height:8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb{
+  background:#e5e7eb;border-radius:9999px;
+}
